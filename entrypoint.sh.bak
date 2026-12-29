@@ -1,0 +1,6 @@
+#!/bin/bash
+set -e
+
+/usr/local/bin/omnidaemon -c /usr/local/bin/omnidaemon.conf
+
+exec /usr/sbin/httpd -DFOREGROUND
